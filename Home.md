@@ -12,6 +12,6 @@ This wiki is here to guide users through our graphical user interface (GUI).  Th
 
 ## Multiple Animal
 * **[Compare Animals](https://github.com/sdb31/Knob_Analysis_Software/wiki/Compare-Animals)**: Compare Mean Distance, Peak Velocity, and HIT for multiple animals to visualize an Animal's progress with respect to the cohort.  Extract raw data to Excel.
-* **Analyze Group**: Analyze data for an entire cohort.  Creates graphs for Mean Distance, HIT, and Peak Velocity.  Extracts data to Excel.
+* **[Analyze Group](https://github.com/sdb31/Knob_Analysis_Software/wiki/Analyze-Group)**: Analyze data for an entire cohort.  Creates graphs for Mean Distance, HIT, and Peak Velocity.  Extracts data to Excel.
 * **[Pre/Post Lesion](https://github.com/sdb31/Knob_Analysis_Software/wiki/Pre-or-Post-Lesion)**: This program creates a separate GUI for graphing Distance, HIT, Peak Acceleration, Peak Velocity, and Turn Profiles before and after a neurological event, such as an injury or inactivation.
 * **[Progress Tracker](https://github.com/sdb31/Knob_Analysis_Software/wiki/Progress-Tracker)**: Produces line graphs for Mean Distance and HIT and gives the option to extract data to Excel.
