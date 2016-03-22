@@ -1,1 +1,1 @@
-[Home](https://github.com/sdb31/Knob_Analysis_Software/wiki)
+Insert Training Manual:
