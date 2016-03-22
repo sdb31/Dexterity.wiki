@@ -1,5 +1,5 @@
 # Welcome to the Knob_Analysis_Software wiki!  
-This wiki is here to explain our graphical user interface (GUI) we use to analyze the data produced by our Knob Behavioral taskI and guide you through each program of the GUI.  We hope you find this helpful!
+This wiki is here to guide users through our graphical user interface (GUI).  We use this GUI to analyze data produced by our Knob Behavioral task.  We hope you find this helpful!
 
 # Analysis Programs
 ## Single Animal
