@@ -1,1 +1,0 @@
-Insert Training Manual:
