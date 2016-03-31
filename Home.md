@@ -1,5 +1,5 @@
 # Welcome to the Knob_Analysis_Software wiki!  
-This wiki is here to guide users through our graphical user interface (GUI).  The Carmel lab uses this GUI to analyze data produced by the Knob Behavioral task.  If you have any questions, or have suggestions for additional analysis programs, please feel free to contact the Carmel Lab at samuel.butensky@gmail.com.  We hope you find this helpful!    
+This wiki is here to guide users through our graphical user interface (GUI).  The Carmel lab uses this GUI to analyze data produced by the Knob Behavioral task designed and developed by Vulintus.  If you have any questions, or have suggestions for additional analysis programs, please feel free to contact the Carmel Lab at samuel.butensky@gmail.com.  We hope you find this helpful!    
 
 [![DOI](https://zenodo.org/badge/20792/sdb31/Knob_Analysis_Software.svg)](https://zenodo.org/badge/latestdoi/20792/sdb31/Knob_Analysis_Software)
 
