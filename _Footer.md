@@ -1,0 +1,1 @@
+![Knob Icon](https://github.com/sdb31/Knob_Analysis_Software/blob/master/Illustrator_Files/Knob_Icon.bmp)
