@@ -5,7 +5,7 @@ This wiki is here to guide users through our graphical user interface (GUI).  Th
 
 # Analysis Programs
 ## Vultinus Analysis
-* **Mototrak Analysis**: Quick and efficient way to explore Knob task variables for one or multiple animals.  Interactive GUI that creates line graphs for multiple variables across multiple time points i.e. Session/Daily/Weekly.  Able to export graphs, data, or both.  
+* **MotoTrak Analysis**: Quick and efficient way to explore Knob task variables for one or multiple animals.  Interactive GUI that creates line graphs for multiple variables across multiple time points i.e. Session/Daily/Weekly.  Able to export graphs, data, or both.  
 
 ## Single Animal
 * **[Quick Session Info](https://github.com/sdb31/Knob_Analysis_Software/wiki/Quick-Session-Info)**: Get quick information about one or more sessions.
