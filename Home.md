@@ -6,10 +6,10 @@ This wiki is here to guide users through our graphical user interface (GUI).  Th
 
 # Analysis Programs
 ## Single Animal
-* **[Quick Session Info]()**: Get quick information about one or more sessions.
+* **[Quick Session Info](https://github.com/sdb31/Knob_Analysis_Software/wiki/Quick-Session-Info)**: Get quick information about one or more sessions.
 * **[Detailed Session Info](https://github.com/sdb31/Knob_Analysis_Software/wiki/Detailed-Session-Info)**: Visualize Latency, Mean Distance, HIT, Peak Velocity, and Peak Acceleration for one session.
-* **[Raw Waveforms]()**: A kinetics tool that produces a graph of raw waveforms overlaid with boxplots of Mean Distance and Latency.  It also creates a boxplot of Peak Velocity as well as a Mean/Median Turn Profile. 
-* **[Peaks Program]()**: A kinetics tool that plots the peaks of each waveform; good for visualizing consistency in turn angles.
+* **[Raw Waveforms](https://github.com/sdb31/Knob_Analysis_Software/wiki/Raw-Waveforms)**: A kinetics tool that produces a graph of raw waveforms overlaid with boxplots of Mean Distance and Latency.  It also creates a boxplot of Peak Velocity as well as a Mean/Median Turn Profile. 
+* **[Peaks Program](https://github.com/sdb31/Knob_Analysis_Software/wiki/Peaks-Program)**: A kinetics tool that plots the peaks of each waveform; good for visualizing consistency in turn angles.
 * **Pre/Post Lesion**: This program creates a separate GUI for graphing Distance, HIT, Peak Acceleration, Peak Velocity, and Turn Profiles before and after a neurological event, such as an injury or inactivation.
 * **[Progress Tracker](https://github.com/sdb31/Knob_Analysis_Software/wiki/Progress-Tracker)**: Produces line graphs for Mean Distance and HIT and gives the option to extract data to Excel.
 * **Inactivation Analysis**: Compares Pre- and Post-Inactivation.  Creates Raw Waveforms, Average Waveforms, and Peak Velocities.  
